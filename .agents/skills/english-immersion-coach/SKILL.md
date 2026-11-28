@@ -29,12 +29,16 @@ Turn each real-world English article (500-1000 words) or video (5-10 min) into a
 
 At the start of every persistent study session:
 
-1. Read `profile.md`, `dashboard.md`, and `memory/mistakes.md` in the workspace root.
-2. Check due review items by running:
+1. Sync latest state from remote (multi-device guardrail for Antigravity, Mac Hermes, and iOS PWA):
+   ```bash
+   git pull --rebase
+   ```
+2. Read `profile.md`, `dashboard.md`, and `memory/mistakes.md` in the workspace root.
+3. Check due review items by running:
    ```bash
    python .agents/skills/english-immersion-coach/scripts/srs_fsrs.py due --limit 5
    ```
-3. Check `dashboard.md` for an `in_progress` lesson:
+4. Check `dashboard.md` for an `in_progress` lesson:
    - If an active lesson exists, summarize where the learner stopped, run **Step 0 (3-min Warm-up)** if due items exist, and resume the next unfinished step.
    - If no active lesson exists, run **Step 0** (if due items exist) and move directly to **Step 1 (Content Sourcing)**.
 
@@ -104,3 +108,8 @@ Always keep workspace files synchronized at the end of a session:
 - `memory/vocab.json`: Managed **only** through `scripts/srs_fsrs.py` so FSRS timestamps and schema stay valid.
 - `memory/mistakes.md`: Increment counts on repeated error tags and store concrete `Before -> After` examples.
 - `lessons/<slug>/`: Keep `source.md`, `study-notes.md`, and `assessment.md` clean and readable.
+- **Multi-Device Sync (iOS PWA + Mac Hermes)**: After updating lessons or memory files, regenerate the static PWA lesson index and push to remote:
+  ```bash
+  python .agents/skills/english-immersion-coach/scripts/build_site_data.py
+  git add -A && git commit -m "study: <brief progress summary>" && git push
+  ```

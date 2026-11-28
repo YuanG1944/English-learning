@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="EngCoach" />
+  <meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+  <title>English Immersion Coach</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" id="syncDot" title="同步状态"></span>
+        <div>
+          <h1>EngCoach</h1>
+          <p class="subtitle" id="syncStatus">正在同步仓库数据…</p>
+        </div>
+      </div>
+      <button class="icon-btn" id="refreshBtn" type="button" aria-label="刷新数据" title="刷新仓库最新数据">
+        ↻
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: TODAY -->
+    <section class="view active" id="view-today" aria-label="今日总览">
+      <div class="stats-grid">
+        <div class="stat-card accent">
+          <span class="stat-label">今日到期</span>
+          <strong class="stat-value" id="statDue">-</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">总词库</span>
+          <strong class="stat-value" id="statTotal">-</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">已稳固 (≥21d)</span>
+          <strong class="stat-value" id="statMature">-</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">主动复用</span>
+          <strong class="stat-value" id="statReuses">-</strong>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="btn primary" id="quickCardsBtn" type="button">开始今日刷卡</button>
+        <button class="btn secondary" id="quickLessonBtn" type="button">进入精读原文</button>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>学习看板</h2>
+          <span class="pill" id="pendingBadge" hidden>0 条待同步</span>
+        </div>
+        <article class="markdown-body" id="dashboardContent">
+          <p class="muted">加载中…</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 2: FLASHCARDS -->
+    <section class="view" id="view-cards" aria-label="FSRS 词卡">
+      <div class="segmented" role="tablist">
+        <button class="seg-btn active" data-card-mode="due" type="button">今日到期 (<span id="dueTabCount">0</span>)</button>
+        <button class="seg-btn" data-card-mode="all" type="button">全部词卡 (<span id="allTabCount">0</span>)</button>
+      </div>
+
+      <div class="sync-banner" id="syncBanner" hidden>
+        <div class="sync-banner-text">
+          <strong id="pendingText">有 0 条刷卡记录待同步</strong>
+          <span>可直接推回 GitHub，或复制发给飞书 Hermes</span>
+        </div>
+        <div class="sync-banner-actions">
+          <button class="btn small primary" id="pushGithubBtn" type="button">同步到 GitHub</button>
+          <button class="btn small secondary" id="copyHermesBtn" type="button">复制给飞书</button>
+        </div>
+      </div>
+
+      <div id="flashcardStage"></div>
+    </section>
+
+    <!-- TAB 3: LESSONS -->
+    <section class="view" id="view-lessons" aria-label="课程精读">
+      <div class="card compact">
+        <label class="field-label" for="lessonSelect">选择课程</label>
+        <select id="lessonSelect" class="select-input"></select>
+        <div class="segmented small-seg" style="margin-top: 10px;">
+          <button class="seg-btn active" data-doc-tab="source" type="button">盲读原文</button>
+          <button class="seg-btn" data-doc-tab="notes" type="button">精学笔记</button>
+          <button class="seg-btn" data-doc-tab="assessment" type="button">通关报告</button>
+        </div>
+      </div>
+
+      <div class="tts-bar" id="ttsBar">
+        <button class="btn small primary" id="ttsPlayBtn" type="button">▶ 朗读本页</button>
+        <button class="btn small secondary" id="ttsStopBtn" type="button">■ 停止</button>
+        <button class="btn small ghost" id="ttsRateBtn" type="button">1.0x</button>
+        <span class="tts-hint">轻点任意英文段落可单段跟读</span>
+      </div>
+
+      <div class="card">
+        <div class="lesson-meta" id="lessonMeta"></div>
+        <article class="markdown-body prose-reading" id="lessonContent">
+          <p class="muted">暂无已建课程。选好第 1 篇素材后，这里会自动展示原文与笔记。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 4: MISTAKES & SETTINGS -->
+    <section class="view" id="view-more" aria-label="错题与设置">
+      <div class="card">
+        <div class="card-header">
+          <h2>错题与中式表达追踪</h2>
+        </div>
+        <article class="markdown-body" id="mistakesContent">
+          <p class="muted">加载中…</p>
+        </article>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>朗读语音设置</h2>
+        </div>
+        <label class="field-label" for="voiceSelect">英文发音人（iOS 原生语音）</label>
+        <select id="voiceSelect" class="select-input"></select>
+        <div class="row-between" style="margin-top: 12px;">
+          <span class="muted">语速（适合精听 / 跟读）</span>
+          <div class="rate-group">
+            <button class="btn small ghost rate-opt" data-rate="0.85" type="button">0.85x</button>
+            <button class="btn small ghost rate-opt" data-rate="1" type="button">1.0x</button>
+            <button class="btn small ghost rate-opt" data-rate="1.15" type="button">1.15x</button>
+          </div>
+        </div>
+        <button class="btn secondary full" id="testVoiceBtn" type="button" style="margin-top: 12px;">试听当前发音</button>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>GitHub 一键回写设置（可选）</h2>
+        </div>
+        <p class="muted small-text">
+          公开仓库无需 Token 即可浏览和刷卡。如希望在手机上直接把 FSRS 刷卡结果写回 <code>memory/vocab.json</code>，可填入仅授权本仓库 <code>Contents: Read &amp; Write</code> 的 Fine-grained PAT（仅保存在本机浏览器 <code>localStorage</code>）。
+        </p>
+        <label class="field-label" for="tokenInput">GitHub Personal Access Token</label>
+        <input id="tokenInput" class="text-input" type="password" placeholder="github_pat_..." autocomplete="off" />
+        <div class="action-row" style="margin-top: 10px;">
+          <button class="btn primary" id="saveTokenBtn" type="button">保存 Token</button>
+          <button class="btn secondary" id="clearTokenBtn" type="button">清除</button>
+        </div>
+        <p class="muted small-text" id="tokenStatus" style="margin-top: 8px;"></p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Mac Hermes 飞书联动</h2>
+        </div>
+        <p class="muted small-text">
+          复制接入指令发给飞书里的 Hermes Agent，即可实现每日定时复习推送 + 语音口语陪练 + 自动同步仓库。
+        </p>
+        <button class="btn secondary full" id="copySetupPromptBtn" type="button">复制飞书 Hermes 一键接入指令</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <button class="tab-btn active" data-tab="today" type="button">
+      <span class="tab-icon">◎</span>
+      <span>今日</span>
+    </button>
+    <button class="tab-btn" data-tab="cards" type="button">
+      <span class="tab-icon">▤</span>
+      <span>刷卡</span>
+    </button>
+    <button class="tab-btn" data-tab="lessons" type="button">
+      <span class="tab-icon">¶</span>
+      <span>精读</span>
+    </button>
+    <button class="tab-btn" data-tab="more" type="button">
+      <span class="tab-icon">⚙</span>
+      <span>错题/设置</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

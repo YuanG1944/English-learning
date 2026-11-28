@@ -1,0 +1,17 @@
+{
+  "name": "English Immersion Coach",
+  "short_name": "EngCoach",
+  "description": "Personal B2- to C1/C2 English immersion reader and FSRS-4.5 flashcard companion",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#275D8C",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
