@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# Optional generated TTS audio files (keep repo lightweight)
+lessons/*/audio/*.mp3
