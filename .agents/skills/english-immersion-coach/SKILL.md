@@ -33,6 +33,7 @@ At the start of every persistent study session:
    ```bash
    git pull --rebase
    ```
+   - On this Mac mini (where `lark-cli` is bound to utility Hermes `pc` `cli_aa56e92835789bb0`), check if any `lessons/*/source.md` has `Feishu Doc: pending` or lacks a `Feishu Doc` URL—if so, sync it to the `English Immersion` folder (`CN6efJ2xwl2P8cdN6Wpci90inie`) and update `source.md` / `dashboard.md`.
 2. Read `profile.md`, `dashboard.md`, and `memory/mistakes.md` in the workspace root.
 3. Check due review items by running:
    ```bash
@@ -58,7 +59,7 @@ Read [teaching-patterns.md](./references/teaching-patterns.md) for exact output 
 - Once the learner picks one:
   1. Create `lessons/YYYY-MM-DD-<slug>/` with `source.md` (metadata, link, and original text or cleaned transcript) and `study-notes.md`.
   2. For YouTube videos, offer to fetch cleaned Markdown subtitles via [media_helper.py](./scripts/media_helper.py) (`subtitles` subcommand).
-  3. **Mirror to Feishu Docs (`lark-cli`)**: Automatically create a Feishu cloud document in the `English Immersion` folder (`CN6efJ2xwl2P8cdN6Wpci90inie`) via `HERMES_HOME=~/.hermes/profiles/pc lark-cli docs +create --doc-format markdown --parent-token CN6efJ2xwl2P8cdN6Wpci90inie --title "YYYY-MM-DD | <Title>" --content "@./lessons/<slug>/source.md" --as user` (using the utility Hermes `pc` profile `cli_aa56e92835789bb0`), and record the returned Feishu Doc URL in `source.md` and `dashboard.md`.
+  3. **Mirror to Feishu Docs (`lark-cli`)**: Automatically create a Feishu cloud document in the `English Immersion` folder (`CN6efJ2xwl2P8cdN6Wpci90inie`) via `HERMES_HOME=~/.hermes/profiles/pc lark-cli docs +create --doc-format markdown --parent-token CN6efJ2xwl2P8cdN6Wpci90inie --title "YYYY-MM-DD | <Title>" --content "@./lessons/<slug>/source.md" --as user` (using the utility Hermes `pc` profile `cli_aa56e92835789bb0`), and record the returned Feishu Doc URL in `source.md` and `dashboard.md`. If running on another device without Feishu/`lark-cli` access, set `- **Feishu Doc**: pending` in `source.md`, commit/push to the GitHub branch, and let this Mac mini pull the latest branch to execute the Feishu upload.
   4. Update `dashboard.md` with `status: in_progress` and `stage: Step 1 (Blind Input)`.
   5. Ask the learner to read/watch the original first (via the Feishu Doc or `source.md`) and come back with: (a) a quick 1-2 sentence takeaway, and (b) any words, sentences, or timestamps where they stumbled.
 
