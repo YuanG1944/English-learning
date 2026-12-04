@@ -1,11 +1,12 @@
 # English Immersion Dashboard
 
-> Last Updated: 2026-11-28
+> Last Updated: 2026-12-04
 
 ## Current Status
-- **Active Lesson**: *(None yet — ready to pick Lesson #1)*
-- **Current Stage**: `Step 1 — Content Sourcing`
-- **Next Action**: Pick 1 of the 3 curated candidates to kick off Blind Input.
+- **Active Lesson**: `2026-12-04-ai-drug-industry` — [Here’s how AI is hijacking the drug industry from the inside](lessons/2026-12-04-ai-drug-industry/source.md)
+- **Status**: `in_progress`
+- **Current Stage**: `Step 1 (Blind Input)`
+- **Next Action**: Read the original article blind, then share a 1–2 sentence takeaway and any words/sentences where you stumbled.
 
 ## Progress Snapshot
 | Metric | Value |

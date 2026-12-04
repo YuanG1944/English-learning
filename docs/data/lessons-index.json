@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-11-28T13:30:10+00:00",
+  "generated_at": "2026-12-04T14:35:57+00:00",
   "repo": "YuanG1944/English-learning",
   "branch": "main",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "2026-12-04-ai-drug-industry",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "level": "B2+",
+      "format": "Article (~577 words)",
+      "has_source": true,
+      "has_notes": true,
+      "has_assessment": false,
+      "audio_files": []
+    }
+  ]
 }
