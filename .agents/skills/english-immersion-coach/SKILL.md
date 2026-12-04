@@ -58,8 +58,9 @@ Read [teaching-patterns.md](./references/teaching-patterns.md) for exact output 
 - Once the learner picks one:
   1. Create `lessons/YYYY-MM-DD-<slug>/` with `source.md` (metadata, link, and original text or cleaned transcript) and `study-notes.md`.
   2. For YouTube videos, offer to fetch cleaned Markdown subtitles via [media_helper.py](./scripts/media_helper.py) (`subtitles` subcommand).
-  3. Update `dashboard.md` with `status: in_progress` and `stage: Step 1 (Blind Input)`.
-  4. Ask the learner to read/watch the original first and come back with: (a) a quick 1-2 sentence takeaway, and (b) any words, sentences, or timestamps where they stumbled.
+  3. **Mirror to Feishu Docs (`lark-cli`)**: Automatically create a Feishu cloud document in the `English Immersion` folder (`CN6efJ2xwl2P8cdN6Wpci90inie`) via `HERMES_HOME=~/.hermes/profiles/pc lark-cli docs +create --doc-format markdown --parent-token CN6efJ2xwl2P8cdN6Wpci90inie --title "YYYY-MM-DD | <Title>" --content "@./lessons/<slug>/source.md" --as user` (using the utility Hermes `pc` profile `cli_aa56e92835789bb0`), and record the returned Feishu Doc URL in `source.md` and `dashboard.md`.
+  4. Update `dashboard.md` with `status: in_progress` and `stage: Step 1 (Blind Input)`.
+  5. Ask the learner to read/watch the original first (via the Feishu Doc or `source.md`) and come back with: (a) a quick 1-2 sentence takeaway, and (b) any words, sentences, or timestamps where they stumbled.
 
 ### Step 2: Comprehension & Listening Calibration (Read + Listen)
 - **Reading/Listening Check**: Ask 2-3 sharp comprehension questions probing implicit logic, tone/irony, or key contrasts (not trivial fact recall).

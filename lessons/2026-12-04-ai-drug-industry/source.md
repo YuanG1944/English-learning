@@ -4,6 +4,7 @@
 - **Author**: Antonio Regalado
 - **Published**: 2026-12-04
 - **URL**: https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+- **Feishu Doc**: https://ucnx1ahikm0q.feishu.cn/docx/I42ad3JMAoTaXHx6BpXcLWAknbd
 - **Format**: Article (~577 words)
 - **Level**: B2+
 - **Track**: Track 1 — Tech, AI & Biotech
