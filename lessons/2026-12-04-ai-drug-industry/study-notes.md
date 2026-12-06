@@ -3,7 +3,7 @@
 - **Lesson Slug**: `2026-12-04-ai-drug-industry`
 - **Source**: MIT Technology Review (`B2+`, ~577 words)
 - **Status**: `in_progress`
-- **Current Stage**: `Step 3 (C1 Lexis & Rhetoric)`
+- **Current Stage**: `Step 4 (Active Output)`
 
 ## Step 1: Blind Input & Learner Stumbles
 - **Learner Summary**:
@@ -22,10 +22,13 @@
   - Clarified `such a business` referent (a full-scale drug company, not AI labs), `while` concessive contrast + `loudly` skepticism, and `Nor is it...` inversion + event-level `it` referent.
 
 ## Step 3: C1 Lexis & Rhetoric Breakdown
-*(Cards presented — awaiting learner confirmation on which items to bank into `memory/vocab.json`)*
-
-## Step 3: C1 Lexis & Rhetoric Breakdown
-*(Pending)*
+- **Banked to `memory/vocab.json` (16 cards, first review `2026-12-07`)**:
+  - Core C1 / journalistic items: `obsolescent`, `menacing`, `spinout`, `staggering`, `helm`, `chug along`, `sift through`, `on its/their face`, `have yet to`, `creep into`, `assimilate`
+  - Additional Feishu comment highlights: `hijack`, `cure`, `improbable`, `molecule`, `gradual`
+- **3 Stealable Sentence Moves**:
+  1. Concessive `while` + skeptical adverb: *"So while [X] are loudly [doing A], they are not yet [proven B]."*
+  2. Negative parallel inversion (`Nor is it...`): *"[X] isn't as [adj] as [A]. Nor is it as [adj] as [B]."*
+  3. Instant dismissal + short punch: *"On their face, these claims are doubtful. ... It’s impossible."*
 
 ## Step 4: Active Output & Dual-Channel Feedback
-*(Pending)*
+*(Pending — ready for tomorrow's session on work Mac)*

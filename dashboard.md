@@ -1,19 +1,19 @@
 # English Immersion Dashboard
 
-> Last Updated: 2026-12-04
+> Last Updated: 2026-12-06
 
 ## Current Status
 - **Active Lesson**: `2026-12-04-ai-drug-industry` — [Here’s how AI is hijacking the drug industry from the inside](lessons/2026-12-04-ai-drug-industry/source.md) ([Feishu Doc](https://ucnx1ahikm0q.feishu.cn/docx/I42ad3JMAoTaXHx6BpXcLWAknbd))
 - **Feishu Folder**: [English Immersion](https://ucnx1ahikm0q.feishu.cn/drive/folder/CN6efJ2xwl2P8cdN6Wpci90inie) (`CN6efJ2xwl2P8cdN6Wpci90inie`)
 - **Status**: `in_progress`
-- **Current Stage**: `Step 3 (C1 Lexis & Rhetoric)`
-- **Next Action**: Review the Step 3 C1 vocabulary cards & sentence structures, confirm which items to add to FSRS `vocab.json`, then move to Step 4 active output.
+- **Current Stage**: `Step 4 (Active Output)`
+- **Next Action**: On work Mac (`2026-12-07`): pull latest repo, run Step 0 warm-up (up to 5 due cards), then complete Step 4 Writing & Speaking drills.
 
 ## Progress Snapshot
 | Metric | Value |
 | :--- | :--- |
 | Lessons Passed | 0 |
-| Vocab & Collocations Banked | 0 |
+| Vocab & Collocations Banked | 16 |
 | Mature Cards (Stability ≥ 21d) | 0 |
 | Active Reuses in Output | 0 |
 | Current Difficulty Tier | Warm-up (B2 → B2+) |

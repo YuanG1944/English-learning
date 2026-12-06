@@ -1,4 +1,405 @@
 {
   "schema_version": 1,
-  "cards": []
+  "cards": [
+    {
+      "id": 1,
+      "term": "obsolescent",
+      "meaning": "gradually becoming outdated or falling out of use (渐趋过时/面临淘汰)",
+      "context": "today's pharmaceutical industry could become obsolescent.",
+      "contrast": "obsolescent (on the way out) vs. obsolete (already completely outdated)",
+      "collocations": "become obsolescent; planned obsolescence",
+      "register": "formal / analytical",
+      "tags": [
+        "tech-pharma"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 2,
+      "term": "menacing",
+      "meaning": "carrying a quiet, ominous sense of danger or intimidation (有威胁感、令人不安的)",
+      "context": "delivers the memorable, and menacing, line: 'I am the captain now.'",
+      "contrast": "menacing (cold/ominous threat) vs. scary (casual) / threatening (blunt)",
+      "collocations": "a menacing tone; a menacing presence; sound mildly menacing",
+      "register": "journalistic / narrative",
+      "tags": [
+        "tone"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 3,
+      "term": "spinout",
+      "meaning": "an independent company formed by breaking off a team or IP from a parent org (分拆独立公司)",
+      "context": "Even though Google's AI-drug spinout Isomorphic Labs raised a staggering $5 billion...",
+      "contrast": "spinout (split from parent lab/uni) vs. startup (from scratch) / subsidiary (parent-owned)",
+      "collocations": "university spinout; AI spinout; spin out a division",
+      "register": "tech / business journalism",
+      "tags": [
+        "business"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 4,
+      "term": "staggering",
+      "meaning": "shockingly large or hard to believe in scale or cost (惊人的、令人瞠目的)",
+      "context": "Isomorphic Labs raised a staggering $5 billion in November...",
+      "contrast": "staggering (packs shock at sheer scale) vs. huge / surprising (flat)",
+      "collocations": "a staggering sum; at a staggering pace; a staggering disparity",
+      "register": "journalistic / emphatic",
+      "tags": [
+        "journalism"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 5,
+      "term": "helm",
+      "meaning": "(v.) to be in charge of and steer an organization or high-stakes venture (掌舵、执掌)",
+      "context": "they are not yet organizations with proven ability to helm such a business.",
+      "contrast": "helm (high-stakes steering) vs. manage / run (routine)",
+      "collocations": "helm a company; at the helm of; take the helm",
+      "register": "journalistic / executive",
+      "tags": [
+        "business"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 6,
+      "term": "chug along",
+      "meaning": "to keep moving steadily at a slow, unglamorous pace without fanfare (稳步缓慢运转)",
+      "context": "when a big cargo ship chugs along a little bit faster, it's not as exciting as a pirate attack.",
+      "contrast": "chug along (steady reliable momentum) vs. move slowly (passive/stalled)",
+      "collocations": "chug along nicely; chug away at a task; keep chugging along",
+      "register": "conversational / vivid journalism",
+      "tags": [
+        "phrasal-verb"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 7,
+      "term": "sift through",
+      "meaning": "to examine a large pile of data or documents carefully to extract signals (仔细梳理/筛选)",
+      "context": "sifting through and summarizing thousands of safety reports...",
+      "contrast": "sift through (painstaking sorting for signals) vs. filter (mechanical) / look through (casual)",
+      "collocations": "sift through evidence; sift through resumes; sift fact from fiction",
+      "register": "natural / analytical",
+      "tags": [
+        "phrasal-verb"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 8,
+      "term": "on its/their face",
+      "meaning": "judging purely by initial appearance before digging deeper (表面上看/乍看之下)",
+      "context": "On their face, these claims are doubtful.",
+      "contrast": "on their face (initial surface check, often before refuting) vs. on the surface (general)",
+      "collocations": "doubtful on its face; absurd on its face; take X at face value",
+      "register": "formal / argumentative",
+      "tags": [
+        "discourse"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 9,
+      "term": "have yet to",
+      "meaning": "still have not done something expected, often hinting at delay (尚未/迟迟未)",
+      "context": "the five-year-old company has yet to initiate any human trials.",
+      "contrast": "have yet to (not yet) vs. have to (obligation) / don't have to (not required)",
+      "collocations": "have yet to materialize; have yet to prove; have yet to disclose",
+      "register": "formal / journalistic",
+      "tags": [
+        "grammar-frame"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 10,
+      "term": "creep into",
+      "meaning": "to enter or spread gradually and almost unnoticed (悄然渗入)",
+      "context": "For us, it's creeping into everything we are doing every day.",
+      "contrast": "creep into (slow, pervasive, almost invisible) vs. enter (neutral)",
+      "collocations": "creep into daily workflows; errors creep in; doubt creeps in",
+      "register": "analytical / vivid",
+      "tags": [
+        "phrasal-verb"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 11,
+      "term": "assimilate",
+      "meaning": "to absorb new technology, ideas, or people into an existing system (吸收并同化)",
+      "context": "the industry is working to assimilate the technology in a Borg-like fashion.",
+      "contrast": "assimilate (absorb until part of self) vs. adopt (start using)",
+      "collocations": "assimilate new tools; assimilate information; cultural assimilation",
+      "register": "formal / analytical",
+      "tags": [
+        "tech-pharma"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 12,
+      "term": "hijack",
+      "meaning": "to seize control of a vehicle, agenda, or industry forcibly (劫持；比喻强行接管)",
+      "context": "Here's how AI is hijacking the drug industry from the inside.",
+      "contrast": "hijack (forcible takeover) vs. disrupt (innovate/shake up)",
+      "collocations": "hijack the conversation; hijack an industry; hijack a flight",
+      "register": "journalistic / metaphorical",
+      "tags": [
+        "stumble"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 13,
+      "term": "cure",
+      "meaning": "(n.) a treatment or medicine that completely heals a disease (疗法、特效药)",
+      "context": "AI is going to deliver better and cheaper cures...",
+      "contrast": "cure (eliminates disease completely) vs. treatment / therapy (manages symptoms)",
+      "collocations": "search for a cure; miracle cure; effective cures",
+      "register": "general / science",
+      "tags": [
+        "stumble"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 14,
+      "term": "improbable",
+      "meaning": "unlikely to happen or be true (不大可能的)",
+      "context": "curing all of humanity's ills in the same time frame is more than improbable. It's impossible.",
+      "contrast": "improbable (very unlikely) vs. impossible (cannot happen at all)",
+      "collocations": "highly improbable; more than improbable; an improbable comeback",
+      "register": "analytical / formal",
+      "tags": [
+        "stumble"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 15,
+      "term": "molecule",
+      "meaning": "the smallest chemical unit of a substance, e.g. a drug compound (分子)",
+      "context": "come up with new ideas for drug molecules...",
+      "contrast": "molecule (bonded atoms) vs. atom (single element) / cell (biology)",
+      "collocations": "drug molecule; target a molecule; small-molecule drug",
+      "register": "science / biotech",
+      "tags": [
+        "stumble"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    },
+    {
+      "id": 16,
+      "term": "gradual",
+      "meaning": "happening slowly over a long period in small steps rather than suddenly (渐进的、逐步的)",
+      "context": "He says AI is already helping with that, but that the process is a gradual one.",
+      "contrast": "gradual (step-by-step over time) vs. abrupt / sudden / drastic",
+      "collocations": "a gradual process; a gradual shift; gradual improvement",
+      "register": "general / analytical",
+      "tags": [
+        "stumble"
+      ],
+      "lessons": [
+        "2026-12-04-ai-drug-industry"
+      ],
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "state": "new",
+      "stability": 0.0,
+      "difficulty": 0.0,
+      "reps": 0,
+      "lapses": 0,
+      "active_reuses": 0,
+      "last_review": null,
+      "next_review": "2026-12-07"
+    }
+  ]
 }
