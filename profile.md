@@ -17,6 +17,7 @@
 - **Wittgenstein-style vocab**: Contextual usage, register, collocations, and near-synonym contrasts over bare Chinese translations.
 - **No mid-dialogue nagging**: Log speaking errors silently during conversation and review them in a clean batch afterward.
 - **Strict honesty on audio**: Never fabricate pronunciation scores when only text/ASR is available (`E0`).
+- **English-only Q&A & prompts**: Ask all comprehension questions, long-sentence probes, writing/speaking prompts, and coaching feedback in English. Keep brief Chinese anchors only inside vocabulary nuance notes when genuinely helpful.
 
 ## Baseline & Focus Watchlist
 *(Updated automatically as lessons progress)*

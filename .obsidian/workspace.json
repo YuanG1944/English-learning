@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "lessons/2026-12-04-ai-drug-industry/source.md",
+                "file": "lessons/2026-12-04-ai-drug-industry/Draft.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "source"
+              "title": "Draft"
             }
           }
         ]
@@ -190,8 +190,10 @@
   },
   "active": "01dd7101b75ef5f7",
   "lastOpenFiles": [
-    "lessons/2026-12-04-ai-drug-industry/study-notes.md",
     "lessons/2026-12-04-ai-drug-industry/source.md",
-    "memory/mistakes.md"
+    "lessons/2026-12-04-ai-drug-industry/Draft.md",
+    "lessons/2026-12-04-ai-drug-industry/study-notes.md",
+    "memory/mistakes.md",
+    "lessons/2026-12-04-ai-drug-industry/未命名.canvas"
   ]
 }
